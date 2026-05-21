@@ -1,0 +1,9 @@
+.spoiler:not(.active) {
+  display: none;
+}
+
+.toggle {
+  color: blue;
+  text-decoration: underline;
+  cursor: pointer;
+}
